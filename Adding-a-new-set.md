@@ -23,7 +23,17 @@ To add a new set:
 3. Some fields are needed to be set manually in the 'cards' table (this needs to be automated):
 
     - if a card is a counter or a backup, set column 'counter' to 1.
-    - if a card mentions some cards in its text by full name, add these names in Japanese to the card_references column. For multiple names use '||' delimiter between names. 
+    - if a card mentions some cards in its text by full name, add these names in Japanese to the card_references column. For multiple names use '||' delimiter between names.
+
+4. We need to update the file with the image links using script 'fetch_image_links.py' from scripts folder.
+
+    ```ps
+    fetch_image_links.py wsmtools_db output_file chosen_set
+    ```
+    wsmtools_db - the same wsmtools database
+    output_file - cardImageLinks.json file from your AppData directory.
+    chosen_set - filter wsmtools db by set, i.e. 'KGL'
+
 
 Now all that is left is to fill card abilities.
 
