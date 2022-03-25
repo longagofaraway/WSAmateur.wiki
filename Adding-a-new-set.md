@@ -10,7 +10,7 @@ To add a new set:
     wsmtools parse your_url
     ```
 
-2. Run the 'migrate_from_wsmtools.py' script from WSAmateur's scripts directory.
+2. Run the 'migrate_from_wsmtools.py' script from WSAmateur's scripts directory. It will add cards from wsmtools database to the existing WSAmateur's database. wsmtools database has to contain only cards that are missing from WSAmateur database, or an error about non unique ID will appear.
     ```ps
     migrate_from_wsmtools.py wsmtools_db existing_db
     ```
@@ -31,8 +31,10 @@ To add a new set:
     fetch_image_links.py wsmtools_db output_file chosen_set
     ```
     wsmtools_db - the same wsmtools database
-    output_file - cardImageLinks.json file from your AppData directory.
+    output_file - specify the name to the new file. Don't specify cardImageLinks.json file from your AppData directory or it will be overwritten.
     chosen_set - filter wsmtools db by set, i.e. 'KGL'
+
+    After that you can insert the contents of output_file to the cardImageLinks.json file from your AppData.
 
 
 Now all that is left is to fill card abilities.
