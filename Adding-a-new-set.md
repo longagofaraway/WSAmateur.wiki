@@ -1,5 +1,3 @@
-# Adding a new set
-
 Adding a new set completely without programming is impossible for now, especially in these early stages, because not every effect is implemented in the game engine. But most of the cards can be created right now. Additionally, some card abilities may be too tricky to represent in WSAmateur's ability syntax notation, and it's easier to just hardcode them. But usually it's 1~3 tricky abilities per set.
 
 To add a new set:
