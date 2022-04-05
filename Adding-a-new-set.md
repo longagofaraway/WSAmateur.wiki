@@ -35,6 +35,4 @@ To add a new set:
     After that you can insert the contents of output_file to the cardImageLinks.json file from your AppData.
 
 
-Now all that is left is to fill card abilities.
-
-TODO - add a doc about ablities in WSAmateur
+Now you can start adding abilities to the cards. [Follow the link](https://github.com/longagofaraway/WSAmateur/wiki/Creating-abilities) to read more about creating abilities.
