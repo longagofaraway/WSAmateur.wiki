@@ -4,13 +4,13 @@ Abilities are described in Ability Syntax Notation (ASN). Full reference can be 
 
 ## Ability Maker
 
-AbilityMaker is a UI tool for creating abilities. It is installed alongside the game. It is just a visual representation of a json document. Currently not everything that can be created is supported in AbilityMaker. When adding ability to the db, the database in your AppData/Roaming/WSAmateur folder is used (~/.local/share/WSAmateur on Linux).
+AbilityMaker is a UI tool for creating abilities. It is installed alongside the game. It is just a visual representation of a json document. When adding ability to the db, the database %AppData%/WSAmateur/development/cards.db is used (~/.local/share/WSAmateur/development folder on Linux). It won't be updated when the game updates.
 
 An example of creating an ability with Ability Maker can be found here https://www.youtube.com/watch?v=NoodtvlMT7I
 
 ## jsonParser
 
-jsonParser is a tool, that allows you to add abilities to the database in json format. It also allows you print existing abilities and edit them. Adding abilities using json format takes a lot of time, so AbilityMaker was created. jsonParser also works with the database in your AppData/Roaming/WSAmateur folder (~/.local/share/WSAmateur on Linux).
+jsonParser is a tool, that allows you to add abilities to the database in json format. It also allows you print existing abilities and edit them. Adding abilities using json format takes a lot of time, so AbilityMaker was created. jsonParser also works with the database in your %AppData%/WSAmateur/development folder (~/.local/share/WSAmateur/development on Linux).
 
 
 ## Ability Syntax Notation
